@@ -1,0 +1,32 @@
+{
+  "name": "mimocode-enable-opencode",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Re-enable opencode & opencode-go providers disabled by mimo-free plugin",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./server": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@mimo-ai/plugin": "^0.1.0-preview.0"
+  }
+}
